@@ -2,7 +2,7 @@
 
 # Project Uniti
 
-**An open, AI-native operating system for organisations**
+**A digital future built by all of us, owned by no one, open to everyone**
 
 [**Vision**](https://unitios.github.io/uniti-site/) | [**Context**](https://github.com/UnitiOS/uniti-context) | [**Architecture**](https://github.com/UnitiOS/uniti-context/blob/main/01-architecture.md) | [**Standard**](https://github.com/UnitiOS/uniti-standard) | [**Specification**](https://github.com/UnitiOS/uniti-os-spec) | [**Build progress**](https://github.com/UnitiOS/uniti-os#progress)
 
@@ -10,11 +10,15 @@
 
 ---
 
-**Uniti** is an open, AI-native operating system for organisations. **Project Uniti** is the collective effort to build it together, as a commons owned by no one. Why we are building it, and the future it serves: **[read the vision →](https://unitios.github.io/uniti-site/)**
+**Uniti** is an open, AI-native operating system for the next generation of organisations and enterprises, and the way they collaborate. **Project Uniti** is the collective effort to build it together, as a commons owned by no one. Why we are building it, and the future it serves: **[read the vision →](https://unitios.github.io/uniti-site/)**
 
 ## What it is
 
-At its core is a **graph of meaning**: an organisation's facts, concepts, relationships, rules and permissions, connected and written once in one open standard. A **kernel** keeps every fact, only ever adding. **Gates** check every fact coming in, every change to meaning and every answer going out. **AI agents** connect through MCP, grounded in the graph: they draft and propose, and people approve.
+At its core, Uniti moves organisations from **a patchwork of disconnected tools to one system of meaning**. Today an organisation's knowledge is split across dozens of tools (records, documents, chats, spreadsheets, dashboards), each holding its own copy of part of the truth and its own idea of what a customer, an order or a deadline is. In Uniti it lives in one **graph of meaning**: the organisation's facts, concepts, relationships, rules and permissions, connected and written once in one open standard. Applications become views onto that graph instead of separate islands, and the system always knows what relates to what and what depends on what.
+
+Context graphs like this are emerging as a new category of enterprise infrastructure: the layer where an organisation's meaning lives, and where its AI can understand and act across every system the organisation uses. We hold that the future is not this layer bolted on top of legacy systems built for a different purpose, reconstructing their meaning after the fact. It is **the foundation, the DNA, from which everything else grows**. And that foundation **belongs to all of us**, not to whichever company sells it.
+
+Around that core, a **kernel** keeps every fact, only ever adding, so nothing is lost or silently overwritten. **Gates** check every fact coming in, every change to meaning and every answer going out. **AI agents** connect through MCP and are grounded in the graph: they reason over what is defined and agreed instead of guessing, draft and propose, and people approve.
 
 It is designed to enable organisational intelligence, intelligent collaboration and coordination, modules anyone can build and swap, and organisations that work together as a network. **[What each capability is, and when it is planned →](https://github.com/UnitiOS/uniti-context/blob/main/02-capabilities.md)**
 
