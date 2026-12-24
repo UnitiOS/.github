@@ -4,7 +4,7 @@
 
 **A digital future built by all of us, owned by no one, open to everyone**
 
-[**Vision**](https://unitios.github.io/uniti-site/) | [**Context**](https://github.com/UnitiOS/uniti-context) | [**Architecture**](https://github.com/UnitiOS/uniti-context/blob/master/01-architecture.md) | [**Standard**](https://github.com/UnitiOS/uniti-standard) | [**Specification**](https://github.com/UnitiOS/UnitiOS-specification) | [**Build progress**](https://github.com/UnitiOS/uniti-os#progress)
+[**Vision**](https://unitios.github.io/uniti-site/) | [**Context**](https://github.com/UnitiOS/uniti-context) | [**Architecture**](https://github.com/UnitiOS/uniti-context/blob/main/01-architecture.md) | [**Standard**](https://github.com/UnitiOS/uniti-standard) | [**Specification**](https://github.com/UnitiOS/uniti-os-spec) | [**Build progress**](https://github.com/UnitiOS/uniti-os#progress)
 
 </div>
 
@@ -18,11 +18,11 @@ At its core, Uniti moves organisations from **a patchwork of disconnected tools 
 
 Context graphs like this are emerging as a new category of enterprise infrastructure: the layer where an organisation's meaning lives, and where its AI can understand and act across every system the organisation uses. We hold that the future is not this layer bolted on top of legacy systems built for a different purpose, reconstructing their meaning after the fact. It is **the foundation, the DNA, from which everything else grows**. And that foundation **belongs to all of us**, not to whichever company sells it.
 
-**Everything built on this foundation is a module.** Modules carry concepts and rules, workflows, agent behaviour and the views people see, so even the interface is content that agents understand and people refine. Anyone can make them: an organisation, the community, an individual builder. Each organisation's own setup is itself a module, recording which modules and versions it uses together, from a single module to a complete specialised system ([levels of composition →](https://github.com/UnitiOS/uniti-context/blob/master/07-levels-of-composition.md)). Because every module speaks the same Standard and lives in the same graph, they fit together. **A modular operating system for modular organisations.**
+**Everything built on this foundation is a module.** Modules carry concepts and rules, workflows, agent behaviour and the views people see, so even the interface is content that agents understand and people refine. Anyone can make them: an organisation, the community, an individual builder. Each organisation's own setup is itself a module, recording which modules and versions it uses together, from a single module to a complete specialised system ([levels of composition →](https://github.com/UnitiOS/uniti-context/blob/main/07-levels-of-composition.md)). Because every module speaks the same Standard and lives in the same graph, they fit together. **A modular operating system for modular organisations.**
 
 Beneath the modules, a **kernel** keeps every fact, only ever adding, so nothing is lost or silently overwritten. **Gates** check every fact coming in, every change to meaning and every answer going out. **AI agents** connect through MCP and are grounded in the graph: they reason over what is defined and agreed instead of guessing, draft and propose, and people approve.
 
-It is designed to enable organisational intelligence, intelligent collaboration and coordination, and organisations that work together as a network. **[What each capability is, and when it is planned →](https://github.com/UnitiOS/uniti-context/blob/master/02-capabilities.md)**
+It is designed to enable organisational intelligence, intelligent collaboration and coordination, and organisations that work together as a network. **[What each capability is, and when it is planned →](https://github.com/UnitiOS/uniti-context/blob/main/02-capabilities.md)**
 
 ```text
     ┌──────────────────────────────────────────────────────────────┐
@@ -43,7 +43,7 @@ It is designed to enable organisational intelligence, intelligent collaboration 
 |---|---|
 | **[uniti-context](https://github.com/UnitiOS/uniti-context)** | Start here: the architecture in plain words, design principles, vocabulary, status. Written for builders and AI agents |
 | **[uniti-standard](https://github.com/UnitiOS/uniti-standard)** | The Uniti Standard: how an organisation's facts and logic are written down |
-| **[UnitiOS-specification](https://github.com/UnitiOS/UnitiOS-specification)** | What Uniti OS v1 does, component by component |
+| **[uniti-os-spec](https://github.com/UnitiOS/uniti-os-spec)** | What Uniti OS v1 does, component by component |
 | **[uniti-os](https://github.com/UnitiOS/uniti-os)** | The implementation, in Rust |
 
 ## Status
@@ -57,4 +57,4 @@ It is designed to enable organisational intelligence, intelligent collaboration 
 
 ## Get involved
 
-Contributions open with CommunityOS. Until then, read the Standard and the specification, point your own AI at these repositories (agents: start with [`uniti-context/AGENTS.md`](https://github.com/UnitiOS/uniti-context/blob/master/AGENTS.md)), and send questions or critique to hello@projectuniti.org. [Sign up for updates →](https://unitios.github.io/uniti-site/build-with-us.html)
+Contributions open with CommunityOS. Until then, read the Standard and the specification, point your own AI at these repositories (agents: start with [`uniti-context/AGENTS.md`](https://github.com/UnitiOS/uniti-context/blob/main/AGENTS.md)), and send questions or critique to hello@projectuniti.org. [Sign up for updates →](https://unitios.github.io/uniti-site/build-with-us.html)
